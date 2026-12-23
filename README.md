@@ -1,5 +1,7 @@
 # rushlaunch
 
+> **Status: Pre-alpha** — masih tahap pengembangan awal, fitur dan perilaku bisa berubah.
+
 Launcher Wayland native (layer-shell) buat MangoWM/Niri dan compositor wlroots lain.
 Dibuat pakai Zig + Cairo/Pango + librsvg, tanpa GTK, dengan kategori aplikasi dan fuzzy search instan.
 
